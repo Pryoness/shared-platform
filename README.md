@@ -2,9 +2,9 @@
 
 A collection of reusable components for building and checking related projects.
 
-## Edition 3
+## Edition 4
 
-Common checks
+Task organization
 
 ## Features
 
