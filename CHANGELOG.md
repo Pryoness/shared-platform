@@ -1,5 +1,12 @@
 # Editions
 
+## Shared Tools · Edition 2
+
+Updated features
+
+- **Dashboard components** — Gives separate dashboards a common foundation while keeping their controls distinct.
+- **Resource trends** — Helps compare how much computing power and memory an application uses over time.
+
 ## Shared Tools · Edition 1
 
 Included features

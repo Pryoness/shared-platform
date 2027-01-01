@@ -2,9 +2,9 @@
 
 A collection of reusable components for building and checking related projects.
 
-## Edition 1
+## Edition 2
 
-Dashboard components · Resource trends · Task organization · Common checks
+Dashboard components · Resource trends
 
 ## Features
 
