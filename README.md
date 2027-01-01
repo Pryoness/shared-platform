@@ -2,9 +2,9 @@
 
 A collection of reusable components for building and checking related projects.
 
-## Edition 2
+## Edition 3
 
-Dashboard components · Resource trends
+Common checks
 
 ## Features
 

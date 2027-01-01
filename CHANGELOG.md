@@ -1,5 +1,11 @@
 # Editions
 
+## Shared Tools · Edition 3
+
+Updated features
+
+- **Common checks** — Reuses sample situations to compare how proposed changes affect related projects.
+
 ## Shared Tools · Edition 2
 
 Updated features
