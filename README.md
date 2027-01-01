@@ -2,7 +2,7 @@
 
 A collection of reusable components for building and checking related projects.
 
-## Edition 4
+## Edition 5
 
 Task organization
 

@@ -1,5 +1,11 @@
 # Editions
 
+## Shared Tools · Edition 5
+
+Updated features
+
+- **Task organization** — Keeps recurring tasks and their individual preferences together for future reference.
+
 ## Shared Tools · Edition 4
 
 Updated features
